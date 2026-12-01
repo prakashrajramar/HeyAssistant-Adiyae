@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hey Assistant</string>
+    <string name="quick_tile_label">Ask Assistant</string>
+    <string name="default_greeting">Hello! I\'m Hey Assistant. What can I do for you?</string>
+    <string name="wake_word_channel_name">Wake-Word Listening</string>
+    <string name="wake_word_channel_desc">Persistent notification shown whenever hands-free Hey Assistant wake-word detection is active.</string>
+    <string name="wake_word_notification_title">Hey Assistant is listening for wake word</string>
+    <string name="wake_word_notification_text">Say "Hey Assistant" or tap to speak. Tap Stop to pause microphone access.</string>
+    <string name="wake_word_detected_title">Hey Assistant activated</string>
+    <string name="wake_word_detected_text">Tap to open voice assistant.</string>
+</resources>

@@ -1,0 +1,74 @@
+# Gradle & Android Studio
+.gradle/
+build/
+*/build/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Signing & Secrets (NEVER commit credentials)
+*.keystore
+*.jks
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Backend Node
+backend/node_modules/
+backend/dist/
+
+# Logs
+*.log
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+local.properties
+secrets.properties
+key.properties
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Android
+.gradle/
+.kotlin/
+**/build/
+.idea/
+.vscode/
+*.iml
+*.apk
+*.aab
+
+# Backend and Node.js
+backend/
+node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ML datasets
+*.npy
+*.wav
+*.pt
+*.pth
+*.zip
+datasets/
+real_voice_samples/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.log
+*.bak
+*.tmp
